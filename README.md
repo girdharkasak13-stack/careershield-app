@@ -13,3 +13,5 @@
 5. Terminal mein ek link milega (usually http://localhost:5173) — Ctrl+Click karke browser mein khol lo.
 
 That's it — the app will be running live from VS Code.
+
+Prachi Singh
