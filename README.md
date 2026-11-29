@@ -14,4 +14,4 @@
 
 That's it — the app will be running live from VS Code.
 
-Prachi Singh
+
